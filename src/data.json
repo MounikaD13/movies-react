@@ -1,0 +1,32 @@
+[
+    {
+        "id":1,
+        "name":"Dude",
+        "category":"rom-com",
+        "year":2025
+    },
+     {
+        "id":2,
+        "name":"Pokiri",
+        "category":"action",
+        "year":2006
+    },
+     {
+        "id":3,
+        "name":"Bahubali",
+        "category":"historic",
+        "year":2015
+    },
+     {
+        "id":4,
+        "name":"bussiness-man",
+        "category":"action",
+        "year":2012
+    },
+     {
+        "id":5,
+        "name":"Anand",
+        "category":"rom",
+        "year":2004
+    }
+]
