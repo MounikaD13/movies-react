@@ -1,21 +1,12 @@
 import React from 'react'
 
-export default function SearchBar({searchTerm,setSearchTerm}) {
+export default function SearchBar({searchTerm, setSearchTerm}) {
   return (
-    <>
-      <input type="text" 
-      placeholder='Enter movie name' 
+    <input type="text" 
+      placeholder='Search for a movie...' 
       value={searchTerm}
-      onChange={(e)=>setSearchTerm(e.target.value)} 
-      style={{
-        width:"40%",
-        borderRadius:"25px",
-        padding:"10px",
-        fontSize:"1.2rem",
-        marginRight:"10px"
-      }}/>
-
-      
-    </>
+      onChange={(e) => setSearchTerm(e.target.value)} 
+      className="search-input"
+    />
   )
 }

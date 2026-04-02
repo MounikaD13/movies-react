@@ -5,7 +5,7 @@ import SearchBar from './components/SearchBar'
 
 export default function App() {
   return (
-    <div>
+    <div className="container">
       <MovieList/>
     </div>
   )

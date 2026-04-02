@@ -4,12 +4,7 @@ export default function CategoryFilter({ categories, selectedCategory, setSelect
   return (
     <>
       <select
-        style={{
-          borderRadius: "10px",
-          width: "30%",
-          padding: "10px",
-          fontSize: "1.2rem"
-        }}
+        className="category-select"
         value={selectedCategory}
         onChange={(e) => setSelectedCategory(e.target.value)}>
         <option value="">All Categories </option>
